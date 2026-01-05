@@ -1,0 +1,7 @@
+{
+  "kindleEmail": "CHANGE_ME@kindle.com",
+  "senderEmail": "CHANGE_ME@gmail.com",
+  "maxArticles": 10,
+  "includeImages": false,
+  "enabled": true
+}

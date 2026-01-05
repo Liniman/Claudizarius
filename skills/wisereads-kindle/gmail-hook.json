@@ -1,0 +1,16 @@
+{
+  "name": "wisereads-to-kindle",
+  "description": "Send Wisereads newsletters to Kindle",
+  "trigger": {
+    "type": "gmail",
+    "filters": {
+      "from": ["readwise.io", "noreply@readwise.io"],
+      "subject_contains": "Wisereads"
+    }
+  },
+  "action": {
+    "type": "skill",
+    "skill": "wisereads-kindle",
+    "save_email_to": "/tmp/wisereads-latest.html"
+  }
+}
